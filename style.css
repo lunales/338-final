@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -6,20 +5,27 @@
 body {
     margin: 0;
     padding: 20px;
-    color: #42263f;
+    color: #7c0059;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 17px;
     line-height: 1.7;
+    text-align: center;
 
     background-color: #fcd6f9;
     background-image: url("images/stars.jpg");
     background-repeat: repeat;
 }
 
+
+/* Photos */
+
 img {
     display: block;
     max-width: 100%;
     height: auto;
+    padding: 0;
+    border: 3px solid #ff78d9;
+    border-radius: 12px;
 }
 
 p {
@@ -27,7 +33,7 @@ p {
 }
 
 a {
-    color: #633579;
+    color: #8302a7;
     text-underline-offset: 4px;
 }
 
@@ -36,9 +42,12 @@ a:hover {
 }
 
 a:focus-visible {
-    outline: 3px solid #633579;
+    outline: 3px solid #8302a7;
     outline-offset: 5px;
 }
+
+
+/* Headings */
 
 h2,
 h3,
@@ -47,7 +56,10 @@ h4 {
 }
 
 h2 {
+    color: #8302a7;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 28px;
+    font-style: italic;
 }
 
 h3 {
@@ -59,7 +71,7 @@ h4 {
 }
 
 
-/* Skip link: appears when using the keyboard */
+/* Skip link */
 
 .skip-link {
     position: absolute;
@@ -67,7 +79,7 @@ h4 {
     left: 15px;
     padding: 10px 15px;
     background-color: #fffafc;
-    color: #42263f;
+    color: #8302a7;
     z-index: 10;
 }
 
@@ -84,12 +96,14 @@ header {
     padding: 35px 25px 0;
     text-align: center;
     background-color: #fcd6f9;
-    border: 1px solid #633579;
+    border: 1px solid #8302a7;
     border-bottom: none;
+    border-radius: 18px 18px 0 0;
 }
 
 header h1 {
     margin: 0;
+    color: #8302a7;
     font-family: "Allura", cursive;
     font-size: 76px;
     font-weight: normal;
@@ -105,7 +119,7 @@ header > p {
 /* Navigation */
 
 nav {
-    border-top: 1px solid #633579;
+    border-top: 1px solid #8302a7;
 }
 
 nav ul {
@@ -120,11 +134,15 @@ nav ul {
 
 nav a {
     display: block;
-    padding: 8px 12px;
-    background-color: #ceafff;
-    border: 1px solid #633579;
-    text-decoration: none;
+    padding: 9px 12px;
+    background-color: #e2afff;
+    border: 2px dotted #8302a7;
+    border-radius: 10px;
+    font-family: Georgia, "Times New Roman", serif;
     font-size: 15px;
+    font-weight: normal;
+    line-height: 1.3;
+    text-decoration: none;
 }
 
 nav a:hover,
@@ -141,8 +159,10 @@ main {
     margin: 0 auto;
     padding: 25px;
     background-color: #fcd6f9;
-    border: 1px solid #633579;
+    border-left: 1px solid #8302a7;
+    border-right: 1px solid #8302a7;
 }
+
 
 /* Three columns on the homepage */
 
@@ -163,8 +183,9 @@ aside {
 aside section {
     margin-bottom: 25px;
     padding: 15px;
-    background-color: #ceafff;
-    border: 2px dotted #633579;
+    background-color: #e2afff;
+    border: 3px dotted #8302a7;
+    border-radius: 12px;
 }
 
 aside h2 {
@@ -176,9 +197,6 @@ aside h2 {
 aside img {
     width: 100%;
     margin: 15px 0;
-    padding: 5px;
-    background-color: #fffafc;
-    border: 1px solid #633579;
 }
 
 aside ul {
@@ -195,8 +213,8 @@ aside li {
 .blog-content {
     min-width: 0;
     padding: 25px;
-    background-color: #fffafc;
-    border: 2px dotted #633579;
+    background-color: #ffffe7;
+    border: 5px solid #ff78d9;
 }
 
 .blog-content > h2 {
@@ -206,11 +224,11 @@ aside li {
 
 #about {
     padding-bottom: 25px;
-    border-bottom: 2px dotted #633579;
+    border-bottom: 2px dotted #8302a7;
 }
 
 #about h3 {
-    color: #633579;
+    color: #8302a7;
     font-style: italic;
 }
 
@@ -225,7 +243,7 @@ aside li {
 .favorites article {
     margin-top: 30px;
     padding-bottom: 30px;
-    border-bottom: 2px dotted #633579;
+    border-bottom: 2px dotted #8302a7;
 }
 
 .favorites article:last-child {
@@ -241,11 +259,54 @@ aside li {
 
 .favorites img {
     width: 100%;
-    max-height: 400px;
-    object-fit: contain;
-    padding: 7px;
-    background-color: #fcd6f9;
-    border: 1px solid #633579;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* Breakfast photo grids */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 240px));
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* Website and recommendation buttons */
+
+.button,
+article > a,
+article > p > a,
+aside section > a {
+    display: inline-block;
+    max-width: 100%;
+    padding: 8px 14px;
+    background-color: #ceafff;
+    color: #42263f;
+    border: 1px solid #8302a7;
+    border-radius: 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button:hover,
+article > a:hover,
+article > p > a:hover,
+aside section > a:hover {
+    background-color: #ffc6fe;
+    text-decoration: underline;
 }
 
 
@@ -256,8 +317,9 @@ footer {
     margin: 0 auto;
     padding: 20px;
     background-color: #ceafff;
-    border: 1px solid #633579;
+    border: 1px solid #8302a7;
     border-top: none;
+    border-radius: 0 0 18px 18px;
     text-align: center;
     font-size: 14px;
 }
@@ -306,8 +368,8 @@ footer p {
     }
 
     nav a {
-        padding: 8px;
-        font-size: 14px;
+        padding: 6px 10px;
+        font-size: 22px;
     }
 
     main {
@@ -329,5 +391,11 @@ footer p {
 
     h2 {
         font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .photo-grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
