@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leslie's Guide to Chicago | Home</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <a href="#main">Skip to main content</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
         <h1>Leslie's Guide to Chicago</h1>
@@ -27,98 +27,165 @@
         </nav>
     </header>
 
-    <main id="main">
-        <section id="about">
-            <h2>Meet the Blogger</h2>
+    <main id="main" class="blog-layout">
 
-            <!-- Replace this placeholder with your photo later. -->
-            <p>[A fun photo of me will go here!]</p>
+        <!-- Left sidebar -->
+        <aside class="left-sidebar">
+            <section>
+                <h2>Hello, I'm Leslie!</h2>
 
-            <p>
-                Hi, I'm Leslie! I'm a Chicago native, born and raised.
-                I've visited pretty much every neighborhood in the city
-                and have found lots of places I love along the way.
-                Whether you're looking for breakfast, a quick lunch,
-                dinner, or a sweet treat, I have a recommendation
-                to share.
-            </p>
+                <img src="images/meet-leslie.jpeg"
+                     alt="Leslie, the blogger behind Leslie's Guide to Chicago">
 
-            <p>
-                Visiting Chicago but not sure what to eat or do?
-                That's where I come in! This guide is for visitors
-                and locals who want to explore Chicago through my
-                personal experiences and recommendations. I'll share
-                why I love each place, stories from my visits, and
-                tips to help you make the most of yours.
-            </p>
-        </section>
-
-        <section>
-            <h2>Explore the Guide</h2>
-            <p>What are you in the mood for?</p>
-
-            <ul>
-                <li>
-                    <a href="breakfast.html">Breakfast</a>
-                    — Start your day with something good.
-                </li>
-                <li>
-                    <a href="lunch.html">Lunch</a>
-                    — Find a spot for your midday meal.
-                </li>
-                <li>
-                    <a href="dinner.html">Dinner</a>
-                    — Pick a place for your next night out.
-                </li>
-                <li>
-                    <a href="fun.html">Fun Things to Do</a>
-                    — Find an activity for your Chicago plans.
-                </li>
-                <li>
-                    <a href="treats.html">Sweet Treats</a>
-                    — Make room for a little dessert.
-                </li>
-                <li>
-                    <a href="explore.html">Places to Explore</a>
-                    — Take a walk and discover another side of the city.
-                </li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Featured Favorites</h2>
-            <p>A few personal favorites from the guide.</p>
-
-            <article>
-                <h3>[Breakfast Spot Name]</h3>
-                <p>[Photo will go here.]</p>
                 <p>
-                    [Introduce a favorite breakfast spot and explain
-                    what you like about it.]
+                    Chicago born and raised. Always looking for
+                    a good meal, a sweet treat, and somewhere to explore.
                 </p>
-                <a href="breakfast.html">See My Breakfast Picks</a>
+
+                <a href="#about">Meet the Blogger</a>
+            </section>
+
+            <section>
+                <h2>Explore the Guide</h2>
+                <p>What are you in the mood for?</p>
+
+                <ul>
+                    <li><a href="breakfast.html">Breakfast</a></li>
+                    <li><a href="lunch.html">Lunch</a></li>
+                    <li><a href="dinner.html">Dinner</a></li>
+                    <li><a href="fun.html">Fun Things to Do</a></li>
+                    <li><a href="treats.html">Sweet Treats</a></li>
+                    <li><a href="explore.html">Places to Explore</a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Center column -->
+        <section class="blog-content">
+            <h2>Welcome to My Chicago Guide</h2>
+
+            <article id="about">
+                <h3>Meet the Blogger</h3>
+
+                <p>
+                    Hi, I'm Leslie! I'm a Chicago native, born and raised.
+                    I've visited pretty much every neighborhood in the city
+                    and have found lots of places I love along the way.
+                    Whether you're looking for breakfast, a quick lunch,
+                    dinner, or a sweet treat, I have a recommendation
+                    to share.
+                </p>
+
+                <p>
+                    Visiting Chicago but not sure what to eat or do?
+                    That's where I come in! This guide is for visitors
+                    and locals who want to explore Chicago through my
+                    personal experiences and recommendations. I'll share
+                    why I love each place, stories from my visits, and
+                    tips to help you make the most of yours.
+                </p>
             </article>
 
-            <article>
-                <h3>[Sweet Treat Spot Name]</h3>
-                <p>[Photo will go here.]</p>
-                <p>
-                    [Introduce a favorite dessert spot and share
-                    what you like to order.]
-                </p>
-                <a href="treats.html">See My Sweet Treat Picks</a>
-            </article>
+            <section class="favorites">
+                <h3>My Personal Favorites</h3>
 
-            <article>
-                <h3>[Place to Explore]</h3>
-                <p>[Photo will go here.]</p>
                 <p>
-                    [Introduce a favorite area and explain
-                    why you enjoy spending time there.]
+                    A few of my go-to spots that I always recommend
+                    when someone asks where to eat in Chicago.
                 </p>
-                <a href="explore.html">See My Places to Explore</a>
-            </article>
+
+                <article>
+                    <h4>La Catedral Cafe</h4>
+
+                    <img src="images/la-catedral.webp"
+                         alt="La Catedral Cafe">
+
+                    <p>
+                        I love La Catedral Cafe for its authentic Mexican
+                        food and the atmosphere. The vibes are so nice,
+                        and there are lots of food options beyond Mexican
+                        dishes too. Everything I've tried has been delicious!
+                    </p>
+
+                    <a href="breakfast.html">See My Breakfast Picks</a>
+                </article>
+
+                <article>
+                    <h4>D'Amato's Bakery</h4>
+
+                    <img src="images/damatos-bakery.jpg"
+                         alt="D'Amato's Bakery">
+
+                    <p>
+                        Chicago does subs really well, and D'Amato's
+                        Bakery is a local favorite for a reason.
+                        It's one of my personal favorites and a spot
+                        I'd recommend if you're craving a good sub.
+                    </p>
+
+                    <a href="lunch.html">See My Lunch Picks</a>
+                </article>
+
+                <article>
+                    <h4>Strings Ramen</h4>
+
+                    <img src="images/strings-ramen.webp"
+                         alt="Strings Ramen">
+
+                    <p>
+                        Strings is always a go-to when I'm craving
+                        yummy ramen. The food is delicious, and
+                        the cute atmosphere inside makes it a place
+                        I love coming back to.
+                    </p>
+
+                    <a href="dinner.html">See My Dinner Picks</a>
+                </article>
+            </section>
         </section>
+
+        <!-- Right sidebar -->
+        <aside class="right-sidebar">
+            <section>
+                <h2>From My Chicago Camera Roll</h2>
+        
+                <p>
+                    Little moments from exploring the city.
+                </p>
+        
+                <img src="images/me-navy.JPG"
+                     alt="Me during a visit to Navy Pier">
+        
+                <img src="images/american-dream.jpeg"
+                     alt="American Dream">
+        
+                <img src="images/the-bean.jpeg"
+                     alt="Cloud Gate, also known as the Bean">
+        
+                <img src="images/sunset.jpeg"
+                     alt="A sunset in Chicago">
+        
+                <img src="images/skyline.jpeg"
+                     alt="The Chicago skyline">
+            </section>
+        
+            <section>
+                <h2>A Sweet Breakfast Pick</h2>
+        
+                <img src="images/crepes.webp"
+                     alt="Crepes at La Catedral Cafe">
+        
+                <p>
+                    The arroz con leche crepes at La Catedral
+                    are one of my favorite things to order!
+                </p>
+        
+                <a href="breakfast.html#la-catedral">
+                    Read About La Catedral
+                </a>
+            </section>
+        </aside>
+
     </main>
 
     <footer>
