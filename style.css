@@ -118,15 +118,19 @@ header > p {
 
 /* Navigation */
 
+/* Navigation */
+
 nav {
-    border-top: 1px solid #8302a7;
+    background: transparent;
+    padding: 0;
+    border-top: 1px dotted #8302a7;
 }
 
 nav ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px;
+    gap: 12px;
     margin: 0;
     padding: 15px 0;
     list-style: none;
@@ -136,11 +140,12 @@ nav a {
     display: block;
     padding: 9px 12px;
     background-color: #e2afff;
-    border: 2px dotted #8302a7;
+    color: #8302a7;
+    border: 1px solid #8302a7;
     border-radius: 10px;
+    box-shadow: 4px 4px 0 #8302a7;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 15px;
-    font-weight: normal;
     line-height: 1.3;
     text-decoration: none;
 }
@@ -149,6 +154,11 @@ nav a:hover,
 nav a[aria-current="page"] {
     background-color: #ffc6fe;
     text-decoration: underline;
+}
+
+nav a:active {
+    transform: translate(4px, 4px);
+    box-shadow: none;
 }
 
 
@@ -215,6 +225,7 @@ aside li {
     padding: 25px;
     background-color: #ffffe7;
     border: 5px solid #ff78d9;
+    border-radius: 10px;
 }
 
 .blog-content > h2 {
@@ -290,8 +301,8 @@ aside section > a {
     display: inline-block;
     max-width: 100%;
     padding: 8px 14px;
-    background-color: #ceafff;
-    color: #42263f;
+    background-color: #e2afff;
+    color: #8302a7;
     border: 1px solid #8302a7;
     border-radius: 10px;
     font-family: Georgia, "Times New Roman", serif;
@@ -316,7 +327,7 @@ footer {
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #ceafff;
+    background-color: #e2afff;
     border: 1px solid #8302a7;
     border-top: none;
     border-radius: 0 0 18px 18px;
@@ -398,4 +409,99 @@ footer p {
     .photo-grid {
         grid-template-columns: minmax(0, 1fr);
     }
+}
+
+/* Clickable photos */
+
+.photo-button {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    cursor: zoom-in;
+}
+
+.photo-button img {
+    margin: 0;
+}
+
+.photo-button:focus-visible,
+#close-lightbox:focus-visible {
+    outline: 3px solid #8302a7;
+    outline-offset: 4px;
+}
+
+
+/* Lightbox popup */
+
+#lightbox {
+    max-width: 95vw;
+    max-height: 95vh;
+    padding: 15px;
+    background-color: #fcd6f9;
+    border: 2px solid #8302a7;
+    border-radius: 12px;
+    overflow: auto;
+}
+
+#lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+#close-lightbox {
+    display: block;
+    margin: 0 0 12px auto;
+    padding: 8px 14px;
+    background-color: #e2afff;
+    color: #42263f;
+    border: 1px solid #8302a7;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+#lightbox-image {
+    width: auto;
+    height: auto;
+    max-width: 85vw;
+    max-height: 75vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+aside .photo-button {
+    margin-bottom: 20px;
+}
+
+/* Breakfast introduction box */
+
+.page-intro {
+    background-color: #ffffe8;
+    border: 4px solid #ff70d5;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+.page-intro h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Dotted divider after each restaurant */
+
+.restaurant-list article {
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+    border-bottom: 3px dotted #8302a7;
+}
+
+
+/* Dotted line above navigation */
+
+nav {
+    border-top: 3px dotted #8302a7;
 }
