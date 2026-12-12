@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
@@ -30,23 +30,44 @@
 
     <main id="main" class="blog-layout">
 
-        <!-- Left sidebar -->
+    <!-- Left sidebar -->
 
-        <aside class="left-sidebar">
-            <section>
-                <h2>Hello, I'm Leslie!</h2>
-
+    <aside class="left-sidebar">
+        <section>
+            <h2>Hello, I'm Leslie!</h2>
                 <button class="photo-button" type="button"
-                        aria-label="Enlarge Leslie's photo">
-                    <img src="images/meet-leslie.jpeg"
-                         alt="Leslie, the blogger behind the guide">
+                    aria-label="Enlarge Leslie's photo">
+                <img src="images/meet-leslie.jpeg"
+                    alt="Leslie, the blogger behind the guide"
+                    data-caption="Hi, I'm Leslie! Chicago born and raised, and the person behind all these recommendations.">
                 </button>
 
-                <p>
-                    Chicago born and raised. Always looking for
-                    a good meal, a sweet treat, and somewhere to explore.
+             <p>
+                Chicago born and raised. Always looking for a good meal, a sweet treat, and somewhere to explore.
                 </p>
-            </section>
+        </section>
+
+            <section>
+                <h2>Choose Your Theme</h2>
+                <p>Pick a background color!</p>
+                
+                <p class="color-options">
+                    <button class="button color-button" type="button"
+                        data-color="#fcd6f9" aria-pressed="true">
+                        Pink
+                    </button>
+                
+                    <button class="button color-button" type="button"
+                        data-color="#ceafff" aria-pressed="false">
+                        Purple
+                    </button>
+                
+                    <button class="button color-button" type="button"
+                        data-color="#ffffe8" aria-pressed="false">
+                        Cream
+                    </button>
+                    </p>
+                </section>
 
             <section>
                 <h2>Explore the Guide</h2>
@@ -57,8 +78,6 @@
                     <li><a href="lunch.html">Lunch</a></li>
                     <li><a href="dinner.html">Dinner</a></li>
                     <li><a href="fun.html">Fun Things to Do</a></li>
-                    <li><a href="treats.html">Sweet Treats</a></li>
-                    <li><a href="explore.html">Places to Explore</a></li>
                 </ul>
             </section>
         </aside>
@@ -89,6 +108,51 @@
                     tips to help you make the most of yours.
                 </p>
             </article>
+            
+            <section class="day-planner">
+                <h3>Let Me Plan Your Day!</h3>
+            
+                <p>
+                    Can't decide? Let me pick a few Chicago favorites for you!
+                </p>
+            
+                <button class="button" id="plan-day" type="button"
+                        aria-controls="day-results">
+                    Plan My Day!
+                </button>
+            
+                <section id="day-results" hidden>
+                    <h4>Your Chicago Day:</h4>
+            
+                    <ul class="day-list">
+                        <li>
+                            <strong>Breakfast:</strong>
+                            <a id="day-breakfast"></a>
+                        </li>
+            
+                        <li>
+                            <strong>Lunch:</strong>
+                            <a id="day-lunch"></a>
+                        </li>
+            
+                        <li>
+                            <strong>Something fun:</strong>
+                            <a id="day-fun"></a>
+                        </li>
+            
+                        <li>
+                            <strong>Dinner:</strong>
+                            <a id="day-dinner"></a>
+                        </li>
+                    </ul>
+            
+                    <p class="planner-note">
+                        Just a couple suggestions to start your itinerary, make sure to check opening hours and travel distances before heading out!
+                    </p>
+                </section>
+            
+                <p id="planner-status" role="status"></p>
+            </section>
 
             <section class="favorites">
                 <h3>My Personal Favorites</h3>
@@ -104,7 +168,8 @@
                     <button class="photo-button" type="button"
                             aria-label="Enlarge La Catedral Cafe photo">
                         <img src="images/la-catedral.webp"
-                             alt="Decor inside La Catedral Cafe">
+                             alt="Decor inside La Catedral Cafe"
+                             data-caption="The decorations inside La Catedral are part of what makes this longtime family favorite so special.">
                     </button>
 
                     <p>
@@ -122,8 +187,9 @@
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge D'Amato's Bakery photo">
-                        <img src="images/damatos-bakery.jpg"
-                             alt="D'Amato's Bakery">
+                        <img src="images/damatos-bakery.png"
+                             alt="D'Amato's Bakery"
+                             data-caption="D'Amato's is one of my favorite places to recommend for a sub. My brother makes a stop whenever he's back in town!">
                     </button>
 
                     <p>
@@ -142,7 +208,8 @@
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Strings Ramen photo">
                         <img src="images/strings-ramen.webp"
-                             alt="Strings Ramen">
+                             alt="Strings Ramen"
+                             data-caption="Strings is my go-to when I'm craving ramen. The Chinatown location is my favorite for a cozy dinner.">
                     </button>
 
                     <p>
@@ -167,54 +234,44 @@
                 <button class="photo-button" type="button"
                         aria-label="Enlarge Navy Pier photo">
                     <img src="images/me-navy.JPG"
-                         alt="Me during a visit to Navy Pier">
+                         alt="Me during a visit to Navy Pier"
+                         data-caption="Me during a visit to Navy Pier, enjoying some time by the lake.">
                 </button>
 
                 <button class="photo-button" type="button"
                         aria-label="Enlarge American Dream photo">
                     <img src="images/american-dream.jpeg"
-                         alt="American Dream">
+                         alt="Tote bags reading The American Dream Made Possible By Immigrants"
+                         data-caption="A little find from around the city with a message that deserves a spot in my camera roll.">
                 </button>
 
                 <button class="photo-button" type="button"
                         aria-label="Enlarge the Bean photo">
                     <img src="images/the-bean.jpeg"
-                         alt="Cloud Gate, also known as the Bean">
+                         alt="Me in front of Cloud Gate, also known as the Bean"
+                         data-caption="A classic Chicago photo stop! Even growing up here, I still enjoy a visit to the Bean.">
                 </button>
 
                 <button class="photo-button" type="button"
                         aria-label="Enlarge sunset photo">
                     <img src="images/sunset.jpeg"
-                         alt="A sunset in Chicago">
+                         alt="A sunset in Chicago"
+                         data-caption="A Chicago sunset from my camera roll. Sometimes the view is all the entertainment you need.">
                 </button>
 
                 <button class="photo-button" type="button"
                         aria-label="Enlarge Chicago skyline photo">
                     <img src="images/skyline.jpeg"
-                         alt="The Chicago skyline">
+                         alt="The Chicago skyline"
+                         data-caption="A view of the Chicago skyline, one of the things I love sharing about my hometown.">
                 </button>
-            </section>
-
-            <section>
-                <h2>A Sweet Breakfast Pick</h2>
-
-                <button class="photo-button" type="button"
-                        aria-label="Enlarge La Catedral crepes photo">
-                    <img src="images/crepes.webp"
-                         alt="Crepes at La Catedral Cafe">
-                </button>
-
-                <p>
-                    The arroz con leche crepes at La Catedral
-                    are one of my favorite things to order!
-                </p>
-
-                <a href="breakfast.html#la-catedral">
-                    Read About La Catedral
-                </a>
             </section>
         </aside>
     </main>
+    
+    <p class="back-to-top">
+        <a class="button" href="#top">Back to Top ↑</a>
+    </p>
 
     <footer>
         <p>
@@ -223,11 +280,10 @@
         </p>
     </footer>
 
-    <!-- Shared popup for all clickable photos -->
-
     <dialog id="lightbox" aria-label="Enlarged photo">
         <button id="close-lightbox" type="button">Close ✕</button>
         <img id="lightbox-image" alt="">
+        <p id="lightbox-caption"></p>
     </dialog>
 
     <script src="script.js"></script>

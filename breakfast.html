@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
@@ -65,10 +65,38 @@
             </p>
         </section>
 
-        <section>
+        <section class="restaurant-list">
             <h2>My Breakfast Picks</h2>
 
-            <article id="allez">
+            <!-- Breakfast filters -->
+
+            <section class="breakfast-filters" aria-label="Breakfast filters">
+                <p class="filter-label">What are you craving?</p>
+
+                <p class="filter-buttons">
+                    <button class="button filter-button" type="button"
+                            data-filter="all" aria-pressed="true">
+                        All
+                    </button>
+
+                    <button class="button filter-button" type="button"
+                            data-filter="sweet" aria-pressed="false">
+                        Sweet
+                    </button>
+
+                    <button class="button filter-button" type="button"
+                            data-filter="savory" aria-pressed="false">
+                        Savory
+                    </button>
+                </p>
+
+                <p id="filter-status" role="status">
+                    Showing all 4 breakfast spots.
+                </p>
+            </section>
+
+
+            <article id="allez" data-taste="savory">
                 <h3>Allez Cafe</h3>
                 <p><strong>Neighborhood:</strong> Bucktown</p>
 
@@ -76,19 +104,22 @@
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Allez breakfast sandwich photo">
                         <img src="images/allez.png"
-                             alt="Close up of breakfast sandwich at Allez Cafe">
+                             alt="Close up of breakfast sandwich at Allez Cafe"
+                             data-caption="The breakfast sandwich that keeps me coming back to Allez. The jalapeño jam makes it so good!">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Allez baked goods photo">
                         <img src="images/baked-goods.jpg"
-                             alt="Baked goods at Allez Cafe">
+                             alt="Baked goods at Allez Cafe"
+                             data-caption="A peek at the baked goods at Allez, in case you want something extra with your breakfast.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge photo from my Allez visit">
                         <img src="images/IMG_8017.webp"
-                             alt="A photo from my visit to Allez Cafe">
+                             alt="A photo from my visit to Allez Cafe"
+                             data-caption="A little moment from my Allez visit, one of my favorite breakfast stops in Bucktown.">
                     </button>
                 </figure>
 
@@ -137,39 +168,54 @@
                     until late morning.
                 </p>
 
-                <p>
+                <p class="restaurant-buttons">
+                    <button class="button order-button" type="button"
+                            aria-expanded="false" aria-controls="allez-order">
+                        My usual order
+                    </button>
+
                     <a class="button" href="https://www.allezcafechicago.com/">
                         Visit Allez Cafe's Website
                     </a>
                 </p>
+
+                <p id="allez-order" class="usual-order" hidden>
+                    The classic breakfast sandwich! The jalapeño jam
+                    with the hash brown and bacon is so good.
+                </p>
             </article>
 
-            <article id="la-catedral">
+
+            <article id="la-catedral" data-taste="savory">
                 <h3>La Catedral Cafe</h3>
 
                 <figure class="photo-grid">
                     <button class="photo-button" type="button"
                             aria-label="Enlarge La Catedral croissant photo">
                         <img src="images/crossant.jpeg"
-                             alt="A croissant at La Catedral Cafe">
+                             alt="A croissant at La Catedral Cafe"
+                             data-caption="A croissant from La Catedral, where there are plenty of breakfast options to choose from.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge La Catedral interior photo">
                         <img src="images/la-catedral.webp"
-                             alt="Decor inside La Catedral Cafe">
+                             alt="Decor inside La Catedral Cafe"
+                             data-caption="The decorations inside La Catedral are part of what makes this place feel so special.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge La Catedral chilaquiles photo">
                         <img src="images/chilaquiles.webp"
-                             alt="Chilaquiles at La Catedral Cafe">
+                             alt="Chilaquiles at La Catedral Cafe"
+                             data-caption="Chilaquiles at La Catedral for those mornings when you're craving something savory.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge La Catedral crepes photo">
                         <img src="images/crepes.webp"
-                             alt="Crepes at La Catedral Cafe">
+                             alt="Crepes at La Catedral Cafe"
+                             data-caption="The arroz con leche crepes are one of my favorite things to order here.">
                     </button>
                 </figure>
 
@@ -211,32 +257,41 @@
                     with other people.
                 </p>
 
-                <p>
-                    <strong>My pick:</strong> The arroz con
-                    leche crepes!
-                </p>
+                <p class="restaurant-buttons">
+                    <button class="button order-button" type="button"
+                            aria-expanded="false" aria-controls="catedral-order">
+                        My usual order
+                    </button>
 
-                <p>
                     <a class="button" href="https://lacatedralcafe.com/">
                         Visit La Catedral Cafe's Website
                     </a>
                 </p>
+
+                <p id="catedral-order" class="usual-order" hidden>
+                    Green chilaquiles with a side of cecina and an
+                    Exótico juice. For a sweet treat, I love the
+                    arroz con leche crepes!
+                </p>
             </article>
 
-            <article id="wildberry">
+
+            <article id="wildberry" data-taste="sweet">
                 <h3>Wildberry</h3>
 
                 <figure class="photo-grid">
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Wildberry French toast photo">
                         <img src="images/french toast.jpg"
-                             alt="French toast at Wildberry">
+                             alt="French toast at Wildberry"
+                             data-caption="Wildberry's French toast is one of my recommendations for a sweet breakfast.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Wildberry pancakes photo">
                         <img src="images/cinimon pankaes.jpeg"
-                             alt="Cinnamon roll pancakes at Wildberry">
+                             alt="Cinnamon roll pancakes at Wildberry"
+                             data-caption="The cinnamon roll pancakes are another reason I recommend Wildberry to anyone with a sweet tooth.">
                     </button>
                 </figure>
 
@@ -267,20 +322,25 @@
                     been great in my experience.
                 </p>
 
-                <p>
-                    <strong>My picks:</strong> The French
-                    toast or cinnamon roll pancakes if you're
-                    craving something sweet.
-                </p>
+                <p class="restaurant-buttons">
+                    <button class="button order-button" type="button"
+                            aria-expanded="false" aria-controls="wildberry-order">
+                        My usual order
+                    </button>
 
-                <p>
                     <a class="button" href="https://wildberrycafe.com/">
                         Visit Wildberry's Website
                     </a>
                 </p>
+
+                <p id="wildberry-order" class="usual-order" hidden>
+                    French toast or cinnamon roll pancakes,
+                    depending on what I'm craving that morning!
+                </p>
             </article>
 
-            <article id="pochos">
+
+            <article id="pochos" data-taste="sweet savory">
                 <h3>Pochos</h3>
                 <p><strong>Neighborhood:</strong> Pilsen</p>
 
@@ -288,19 +348,22 @@
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Pochos steak photo">
                         <img src="images/pochos-steak.webp"
-                             alt="A steak dish at Pochos">
+                             alt="A steak dish at Pochos"
+                             data-caption="A savory dish at Pochos, one of my newer breakfast discoveries in Pilsen.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Pochos menu photo">
                         <img src="images/pochos-menu.webp"
-                             alt="The menu at Pochos">
+                             alt="The menu at Pochos"
+                             data-caption="A look at the menu at Pochos to help you decide what you're craving.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Pochos French toast photo">
                         <img src="images/pochos-french.webp"
-                             alt="French toast at Pochos">
+                             alt="French toast at Pochos"
+                             data-caption="French toast at Pochos, a sweet option before spending the afternoon exploring Pilsen.">
                     </button>
                 </figure>
 
@@ -336,15 +399,29 @@
                     Pilsen and explore the neighborhood.
                 </p>
 
-                <p>
+                <p class="restaurant-buttons">
+                    <button class="button order-button" type="button"
+                            aria-expanded="false" aria-controls="pochos-order">
+                        My usual order
+                    </button>
+
                     <a class="button" href="https://www.pochoschicago.com/">
                         Visit Pochos' Website
                     </a>
+                </p>
+
+                <p id="pochos-order" class="usual-order" hidden>
+                    The chicken empanadas or chilaquiles!
+                    Those would be my picks.
                 </p>
             </article>
         </section>
     </main>
 
+    <p class="back-to-top">
+        <a class="button" href="#top">Back to Top ↑</a>
+    </p>
+    
     <footer>
         <p>
             &copy; <span id="year">2026</span>
@@ -355,6 +432,7 @@
     <dialog id="lightbox" aria-label="Enlarged photo">
         <button id="close-lightbox" type="button">Close ✕</button>
         <img id="lightbox-image" alt="">
+        <p id="lightbox-caption"></p>
     </dialog>
 
     <script src="script.js"></script>

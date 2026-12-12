@@ -10,22 +10,9 @@ body {
     font-size: 17px;
     line-height: 1.7;
     text-align: center;
-
     background-color: #fcd6f9;
     background-image: url("images/stars.jpg");
     background-repeat: repeat;
-}
-
-
-/* Photos */
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    padding: 0;
-    border: 3px solid #ff78d9;
-    border-radius: 12px;
 }
 
 p {
@@ -39,11 +26,6 @@ a {
 
 a:hover {
     color: #42263f;
-}
-
-a:focus-visible {
-    outline: 3px solid #8302a7;
-    outline-offset: 5px;
 }
 
 
@@ -71,6 +53,15 @@ h4 {
 }
 
 
+/* Keyboard focus */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #8302a7;
+    outline-offset: 5px;
+}
+
+
 /* Skip link */
 
 .skip-link {
@@ -88,7 +79,7 @@ h4 {
 }
 
 
-/* Blog header */
+/* Header */
 
 header {
     max-width: 1200px;
@@ -118,12 +109,10 @@ header > p {
 
 /* Navigation */
 
-/* Navigation */
-
 nav {
     background: transparent;
     padding: 0;
-    border-top: 1px dotted #8302a7;
+    border-top: 3px dotted #8302a7;
 }
 
 nav ul {
@@ -162,7 +151,7 @@ nav a:active {
 }
 
 
-/* Main content block */
+/* Main content */
 
 main {
     max-width: 1200px;
@@ -174,7 +163,7 @@ main {
 }
 
 
-/* Three columns on the homepage */
+/* Homepage columns */
 
 .blog-layout {
     display: grid;
@@ -184,7 +173,7 @@ main {
 }
 
 
-/* Left and right sidebars */
+/* Sidebars */
 
 aside {
     font-size: 15px;
@@ -202,11 +191,6 @@ aside h2 {
     margin-top: 0;
     font-size: 21px;
     text-align: center;
-}
-
-aside img {
-    width: 100%;
-    margin: 15px 0;
 }
 
 aside ul {
@@ -244,7 +228,7 @@ aside li {
 }
 
 
-/* Personal favorites */
+/* Homepage favorites */
 
 .favorites > h3 {
     margin-top: 30px;
@@ -268,6 +252,58 @@ aside li {
     text-align: center;
 }
 
+
+/* Category page introductions */
+
+.page-intro {
+    margin-bottom: 35px;
+    padding: 25px;
+    background-color: #ffffe8;
+    border: 4px solid #ff70d5;
+    border-radius: 10px;
+}
+
+.page-intro h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+
+/* Restaurant and activity dividers */
+
+.restaurant-list article {
+    padding-bottom: 30px;
+    margin-bottom: 35px;
+    border-bottom: 3px dotted #8302a7;
+}
+
+
+/* General photos */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    padding: 0;
+    border: 3px solid #ff78d9;
+    border-radius: 12px;
+}
+
+
+/* Sidebar photos */
+
+aside img {
+    width: 100%;
+    margin: 15px 0;
+}
+
+aside .photo-button {
+    margin-bottom: 20px;
+}
+
+
+/* Homepage favorite photos */
+
 .favorites img {
     width: 100%;
     height: 300px;
@@ -275,7 +311,7 @@ aside li {
 }
 
 
-/* Breakfast photo grids */
+/* Restaurant photo grids */
 
 .photo-grid {
     display: grid;
@@ -292,7 +328,25 @@ aside li {
 }
 
 
-/* Website and recommendation buttons */
+/* Clickable photos */
+
+.photo-button {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 12px;
+    cursor: zoom-in;
+}
+
+.photo-button img {
+    margin: 0;
+}
+
+
+/* Website links and feature buttons */
 
 .button,
 article > a,
@@ -312,6 +366,10 @@ aside section > a {
     text-decoration: none;
 }
 
+button.button {
+    cursor: pointer;
+}
+
 .button:hover,
 article > a:hover,
 article > p > a:hover,
@@ -320,6 +378,345 @@ aside section > a:hover {
     text-decoration: underline;
 }
 
+
+/* My usual order reveal box */
+
+.usual-order {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffffe8;
+    border: 2px dotted #8302a7;
+    border-radius: 10px;
+}
+
+.restaurant-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* Lightbox */
+
+#lightbox {
+    max-width: 95vw;
+    max-height: 95vh;
+    padding: 15px;
+    background-color: #fcd6f9;
+    border: 2px solid #8302a7;
+    border-radius: 12px;
+    overflow: auto;
+}
+
+#lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+#close-lightbox {
+    display: block;
+    margin: 0 0 12px auto;
+    padding: 8px 14px;
+    background-color: #e2afff;
+    color: #42263f;
+    border: 1px solid #8302a7;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+}
+
+#lightbox-image {
+    width: auto;
+    height: auto;
+    max-width: 85vw;
+    max-height: 75vh;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+#lightbox-caption {
+    max-width: 65ch;
+    margin: 15px auto 0;
+    color: #8302a7;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* Background color choices */
+
+.color-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 0;
+}
+
+.color-button {
+    width: 100%;
+    min-height: 44px;
+    background-color: #fffafc;
+    color: #4b1268;
+    border: 2px solid #4b1268;
+    font-weight: bold;
+}
+
+.color-button:hover {
+    background-color: #fcd6f9;
+}
+
+/* Selected theme */
+
+.color-button[aria-pressed="true"] {
+    outline: none;
+    border: 3px solid #4b1268;
+}
+
+.color-button[aria-pressed="true"]::after {
+    content: " ✓";
+}
+
+/* Keyboard focus */
+
+.color-button:focus-visible {
+    outline: 3px solid #4b1268;
+    outline-offset: 4px;
+}
+
+/* Breakfast filters */
+
+.breakfast-filters {
+    margin: 20px auto 35px;
+    padding: 16px;
+    border: 3px dotted #8302a7;
+    border-radius: 12px;
+}
+
+.filter-label {
+    margin: 0 0 12px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+    margin: 0;
+}
+
+.filter-button {
+    padding: 6px 18px;
+    border-radius: 25px;
+    background-color: transparent;
+}
+
+.filter-button[aria-pressed="true"] {
+    background-color: #8302a7;
+    color: #ffffff;
+    outline: none;
+}
+
+.filter-button:focus-visible {
+    outline: 3px solid #8302a7;
+    outline-offset: 4px;
+}
+
+#filter-status {
+    margin: 12px 0 0;
+    font-size: 14px;
+}
+
+/* Back to top */
+
+.back-to-top {
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+    background-color: #fcd6f9;
+    border-left: 1px solid #8302a7;
+    border-right: 1px solid #8302a7;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Smooth photo zoom */
+
+.photo-button img {
+    transition: transform 0.2s ease;
+}
+
+/* Zoom slightly when using a mouse */
+
+@media (hover: hover) {
+    .photo-button:hover img {
+        transform: scale(1.03);
+    }
+}
+
+/* Same effect for keyboard users */
+
+.photo-button:focus-visible img {
+    transform: scale(1.03);
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .photo-button img {
+        transition: none;
+    }
+
+    .photo-button:hover img,
+    .photo-button:focus-visible img {
+        transform: none;
+    }
+}
+
+/* Quick fade */
+
+@keyframes content-reveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Animate text and images, keeping panels visible */
+main h2,
+main h3,
+main h4,
+main p,
+main li,
+main article > a,
+.photo-button img,
+footer p {
+    animation: content-reveal 0.45s ease-out backwards;
+}
+
+/* Reveal from top to bottom */
+main h2 {
+    animation-delay: 0.22s;
+}
+
+main h3,
+main h4 {
+    animation-delay: 0.28s;
+}
+
+main p,
+main li,
+main article > a {
+    animation-delay: 0.34s;
+}
+
+.photo-button img {
+    animation-delay: 0.4s;
+}
+
+footer p {
+    animation-delay: 0.46s;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    header h1,
+    header > p,
+    nav a,
+    main h2,
+    main h3,
+    main h4,
+    main p,
+    main li,
+    main article > a,
+    .photo-button img,
+    footer p {
+        animation: none;
+    }
+}
+
+/* Homepage day planner */
+
+.day-planner {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: #fcd6f9;
+    border: 2px dotted #8302a7;
+    border-radius: 12px;
+}
+
+.day-planner h3 {
+    margin-top: 0;
+}
+
+.day-planner h4 {
+    margin: 25px 0 15px;
+}
+
+.day-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+}
+
+.day-list li {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px dotted #8302a7;
+}
+
+.day-list strong {
+    display: block;
+    color: #7c0059;
+}
+
+.planner-note {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+.day-planner::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -27px;
+    border-bottom: 2px dotted #8302a7;
+}
+
+.day-planner {
+    position: relative;
+    margin-bottom: 55px;
+}
+
+/* Announce results without displaying duplicate text */
+
+#planner-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
 
 /* Footer */
 
@@ -340,6 +737,8 @@ footer p {
 }
 
 
+
+
 /* Tablet layout */
 
 @media screen and (max-width: 1000px) {
@@ -355,6 +754,10 @@ footer p {
     .right-sidebar img {
         max-width: 300px;
         margin: 20px auto;
+    }
+
+    .right-sidebar .photo-button img {
+        margin: 0 auto;
     }
 }
 
@@ -400,10 +803,17 @@ footer p {
         margin: 15px auto;
     }
 
+    .left-sidebar .photo-button img {
+        margin: 0 auto;
+    }
+
     h2 {
         font-size: 25px;
     }
 }
+
+
+/* phone photo grid */
 
 @media screen and (max-width: 450px) {
     .photo-grid {
@@ -411,97 +821,3 @@ footer p {
     }
 }
 
-/* Clickable photos */
-
-.photo-button {
-    display: block;
-    width: 100%;
-    min-width: 0;
-    padding: 0;
-    background: transparent;
-    border: none;
-    border-radius: 12px;
-    cursor: zoom-in;
-}
-
-.photo-button img {
-    margin: 0;
-}
-
-.photo-button:focus-visible,
-#close-lightbox:focus-visible {
-    outline: 3px solid #8302a7;
-    outline-offset: 4px;
-}
-
-
-/* Lightbox popup */
-
-#lightbox {
-    max-width: 95vw;
-    max-height: 95vh;
-    padding: 15px;
-    background-color: #fcd6f9;
-    border: 2px solid #8302a7;
-    border-radius: 12px;
-    overflow: auto;
-}
-
-#lightbox::backdrop {
-    background-color: rgba(0, 0, 0, 0.8);
-}
-
-#close-lightbox {
-    display: block;
-    margin: 0 0 12px auto;
-    padding: 8px 14px;
-    background-color: #e2afff;
-    color: #42263f;
-    border: 1px solid #8302a7;
-    border-radius: 8px;
-    font-family: Georgia, serif;
-    cursor: pointer;
-}
-
-#lightbox-image {
-    width: auto;
-    height: auto;
-    max-width: 85vw;
-    max-height: 75vh;
-    margin: 0 auto;
-    object-fit: contain;
-}
-
-aside .photo-button {
-    margin-bottom: 20px;
-}
-
-/* Breakfast introduction box */
-
-.page-intro {
-    background-color: #ffffe8;
-    border: 4px solid #ff70d5;
-    border-radius: 10px;
-    padding: 25px;
-    margin-bottom: 35px;
-}
-
-.page-intro h2 {
-    margin-top: 0;
-    text-align: center;
-}
-
-/* Dotted divider after each restaurant */
-
-.restaurant-list article {
-    padding-bottom: 30px;
-    margin-bottom: 35px;
-    border-bottom: 3px dotted #8302a7;
-}
-
-
-/* Dotted line above navigation */
-
-nav {
-    border-top: 3px dotted #8302a7;
-}
