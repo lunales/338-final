@@ -30,44 +30,47 @@
 
     <main id="main" class="blog-layout">
 
-    <!-- Left sidebar -->
+        <!-- Left sidebar -->
 
-    <aside class="left-sidebar">
-        <section>
-            <h2>Hello, I'm Leslie!</h2>
+        <aside class="left-sidebar"
+               aria-label="About Leslie and guide options">
+            <section>
+                <h2>Hello, I'm Leslie!</h2>
+
                 <button class="photo-button" type="button"
-                    aria-label="Enlarge Leslie's photo">
-                <img src="images/meet-leslie.jpeg"
-                    alt="Leslie, the blogger behind the guide"
-                    data-caption="Hi, I'm Leslie! Chicago born and raised, and the person behind all these recommendations.">
+                        aria-label="Enlarge Leslie's photo">
+                    <img src="images/meet-leslie.jpeg"
+                         alt="Leslie, the blogger behind the guide"
+                         data-caption="Hi, I'm Leslie! Chicago born and raised, and the person behind all these recommendations.">
                 </button>
 
-             <p>
-                Chicago born and raised. Always looking for a good meal, a sweet treat, and somewhere to explore.
+                <p>
+                    Chicago born and raised. Always looking for
+                    a good meal, a sweet treat, and somewhere to explore.
                 </p>
-        </section>
+            </section>
 
             <section>
                 <h2>Choose Your Theme</h2>
                 <p>Pick a background color!</p>
-                
+
                 <p class="color-options">
                     <button class="button color-button" type="button"
-                        data-color="#fcd6f9" aria-pressed="true">
+                            data-color="#fcd6f9" aria-pressed="true">
                         Pink
                     </button>
-                
+
                     <button class="button color-button" type="button"
-                        data-color="#ceafff" aria-pressed="false">
+                            data-color="#ceafff" aria-pressed="false">
                         Purple
                     </button>
-                
+
                     <button class="button color-button" type="button"
-                        data-color="#ffffe8" aria-pressed="false">
+                            data-color="#ffffe8" aria-pressed="false">
                         Cream
                     </button>
-                    </p>
-                </section>
+                </p>
+            </section>
 
             <section>
                 <h2>Explore the Guide</h2>
@@ -108,49 +111,51 @@
                     tips to help you make the most of yours.
                 </p>
             </article>
-            
+
             <section class="day-planner">
                 <h3>Let Me Plan Your Day!</h3>
-            
+
                 <p>
                     Can't decide? Let me pick a few Chicago favorites for you!
                 </p>
-            
+
                 <button class="button" id="plan-day" type="button"
                         aria-controls="day-results">
                     Plan My Day!
                 </button>
-            
+
                 <section id="day-results" hidden>
                     <h4>Your Chicago Day:</h4>
-            
+
                     <ul class="day-list">
                         <li>
                             <strong>Breakfast:</strong>
                             <a id="day-breakfast"></a>
                         </li>
-            
+
                         <li>
                             <strong>Lunch:</strong>
                             <a id="day-lunch"></a>
                         </li>
-            
+
                         <li>
                             <strong>Something fun:</strong>
                             <a id="day-fun"></a>
                         </li>
-            
+
                         <li>
                             <strong>Dinner:</strong>
                             <a id="day-dinner"></a>
                         </li>
                     </ul>
-            
+
                     <p class="planner-note">
-                        Just a couple suggestions to start your itinerary, make sure to check opening hours and travel distances before heading out!
+                        Just a couple suggestions to start your itinerary,
+                        make sure to check opening hours and travel
+                        distances before heading out!
                     </p>
                 </section>
-            
+
                 <p id="planner-status" role="status"></p>
             </section>
 
@@ -226,7 +231,8 @@
 
         <!-- Right sidebar -->
 
-        <aside class="right-sidebar">
+        <aside class="right-sidebar"
+               aria-label="Chicago camera roll">
             <section>
                 <h2>From My Chicago Camera Roll</h2>
                 <p>Little moments from exploring the city.</p>
@@ -268,12 +274,12 @@
             </section>
         </aside>
     </main>
-    
-    <p class="back-to-top">
-        <a class="button" href="#top">Back to Top ↑</a>
-    </p>
 
     <footer>
+        <p class="back-to-top">
+            <a class="button" href="#top">Back to Top ↑</a>
+        </p>
+
         <p>
             &copy; <span id="year">2026</span>
             Leslie's Guide to Chicago. Created by Leslie Luna.
@@ -282,7 +288,11 @@
 
     <dialog id="lightbox" aria-label="Enlarged photo">
         <button id="close-lightbox" type="button">Close ✕</button>
-        <img id="lightbox-image" alt="">
+
+        <img id="lightbox-image"
+             src="images/la-catedral.webp"
+             alt="Decor inside La Catedral Cafe">
+
         <p id="lightbox-caption"></p>
     </dialog>
 

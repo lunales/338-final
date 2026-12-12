@@ -95,7 +95,6 @@
                 </p>
             </section>
 
-
             <article id="allez" data-taste="savory">
                 <h3>Allez Cafe</h3>
                 <p><strong>Neighborhood:</strong> Bucktown</p>
@@ -184,7 +183,6 @@
                     with the hash brown and bacon is so good.
                 </p>
             </article>
-
 
             <article id="la-catedral" data-taste="savory">
                 <h3>La Catedral Cafe</h3>
@@ -275,21 +273,20 @@
                 </p>
             </article>
 
-
             <article id="wildberry" data-taste="sweet">
                 <h3>Wildberry</h3>
 
                 <figure class="photo-grid">
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Wildberry French toast photo">
-                        <img src="images/french toast.jpg"
+                        <img src="images/french%20toast.jpg"
                              alt="French toast at Wildberry"
                              data-caption="Wildberry's French toast is one of my recommendations for a sweet breakfast.">
                     </button>
 
                     <button class="photo-button" type="button"
                             aria-label="Enlarge Wildberry pancakes photo">
-                        <img src="images/cinimon pankaes.jpeg"
+                        <img src="images/cinimon%20pankaes.jpeg"
                              alt="Cinnamon roll pancakes at Wildberry"
                              data-caption="The cinnamon roll pancakes are another reason I recommend Wildberry to anyone with a sweet tooth.">
                     </button>
@@ -338,7 +335,6 @@
                     depending on what I'm craving that morning!
                 </p>
             </article>
-
 
             <article id="pochos" data-taste="sweet savory">
                 <h3>Pochos</h3>
@@ -418,11 +414,11 @@
         </section>
     </main>
 
-    <p class="back-to-top">
-        <a class="button" href="#top">Back to Top ↑</a>
-    </p>
-    
     <footer>
+        <p class="back-to-top">
+            <a class="button" href="#top">Back to Top ↑</a>
+        </p>
+
         <p>
             &copy; <span id="year">2026</span>
             Leslie's Guide to Chicago. Created by Leslie Luna.
@@ -431,7 +427,11 @@
 
     <dialog id="lightbox" aria-label="Enlarged photo">
         <button id="close-lightbox" type="button">Close ✕</button>
-        <img id="lightbox-image" alt="">
+
+        <img id="lightbox-image"
+             src="images/la-catedral.webp"
+             alt="Decor inside La Catedral Cafe">
+
         <p id="lightbox-caption"></p>
     </dialog>
 
